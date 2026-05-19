@@ -12,7 +12,7 @@ import { Todo } from '../../services/todo.service';
       <input
         type="checkbox"
         [checked]="todo.completed"
-        (change)="toggle()"
+        (change)="toggleTodo()"
         class="checkbox"
       >
       <span
@@ -32,7 +32,7 @@ import { Todo } from '../../services/todo.service';
         class="edit-input"
         autofocus
       >
-      <button (click)="delete()" class="delete-btn">🗑️</button>
+      <button (click)="deleteTodo()" class="delete-btn">🗑️</button>
     </div>
   `,
   styles: [`
